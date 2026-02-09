@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gemini Chat Bot</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="app">
+    <header class="app-header">
+        <h1>Gemini Chat Bot</h1>
+        <p class="subtitle">Spring Boot + HTML / CSS / JS</p>
+    </header>
+
+    <main class="chat-container">
+        <div id="messages" class="messages"></div>
+
+        <form id="chat-form" class="chat-input-bar">
+            <textarea id="message-input"
+                      placeholder="Ask Gemini anything..."
+                      rows="2"></textarea>
+            <button type="submit" id="send-btn">Send</button>
+        </form>
+    </main>
+
+    <footer class="footer">
+        Make sure you set your <code>GEMINI_API_KEY</code> before chatting.
+    </footer>
+</div>
+
+<script src="/script.js"></script>
+</body>
+</html>
